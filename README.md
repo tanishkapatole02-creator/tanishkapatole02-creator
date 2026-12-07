@@ -22,6 +22,13 @@
 - HTML
 - AI & Machine Learning
 
+- <h2 align="center">📊 GitHub Statistics</h2>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=tanishkapatole02-creator&show_icons=true&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishkapatole02-creator&layout=compact&theme=tokyonight" width="48%" />
+</p>
+
 ## 🎯 My Goals
 
 To become a skilled AI/ML Engineer and build meaningful projects.
