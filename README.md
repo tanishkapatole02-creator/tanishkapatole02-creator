@@ -1,16 +1,27 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Tanishka Patole</h1>
+<h3 align="center">Aspiring AI/ML Developer | Python Enthusiast</h3>
 
-<!--
-**tanishkapatole02-creator/tanishkapatole02-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  Welcome to my GitHub Profile! 🚀
+</p>
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 AIML Diploma Student
+- 💻 Interested in Artificial Intelligence & Machine Learning
+- 🌱 Currently learning Python, C and Data Structures
+- 🧠 Love problem solving and learning new technologies
+- 🎨 Interested in creativity, sketching and presentation
+
+## 🛠️ Tech Stack
+
+- Python
+- C Programming
+- HTML
+- AI & Machine Learning
+
+## 🎯 My Goals
+
+To become a skilled AI/ML Engineer and build meaningful projects.
+
+## 🌟 Thank You for Visiting!
