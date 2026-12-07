@@ -1,7 +1,12 @@
 <h1 align="center">👋 Welcome to My GitHub Profile!</h1>
 <h3 align="center">Aspiring AI/ML Developer 🚀</h3>
 <p align="center">Python | C | HTML | Artificial Intelligence</p>
+<h1 align="center">Hi 👋, I'm Tanishka Patole</h1>
+<h3 align="center">Aspiring AI/ML Developer | Python Enthusiast</h3>
 
+<p align="center">
+  Welcome to my GitHub Profile! 🚀
+</p>
 ## 👩‍💻 About Me
 
 - 🎓 AIML Diploma Student
