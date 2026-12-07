@@ -28,9 +28,23 @@
   <img src="https://github-readme-stats.vercel.app/api?username=tanishkapatole02-creator&show_icons=true&theme=tokyonight" width="48%" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tanishkapatole02-creator&layout=compact&theme=tokyonight" width="48%" />
 </p>
+<h2 align="center">🌐 Connect With Me</h2>
 
+<p align="center">
+  <a href="https://github.com/tanishkapatole02-creator">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
+<h3 align="center">✨ Thanks for visiting my profile! ✨</h3>
+                                                        
 ## 🎯 My Goals
 
 To become a skilled AI/ML Engineer and build meaningful projects.
+<h2 align="center">📊 GitHub Statistics</h2>
+
 
 ## 🌟 Thank You for Visiting!
